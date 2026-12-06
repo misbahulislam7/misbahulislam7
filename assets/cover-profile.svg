@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="Abstract tectonic plates of light and circuit">
+  <title>Digital tectonics — repository cover</title>
+  <defs>
+    <linearGradient id="c-slab-a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1B2A4A"/>
+      <stop offset="0.5" stop-color="#141B28"/>
+      <stop offset="1" stop-color="#0A0C10"/>
+    </linearGradient>
+    <linearGradient id="c-slab-b" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2F81F7" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#16233C" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#0A0C10"/>
+    </linearGradient>
+    <linearGradient id="c-edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2F81F7" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#8FC0FF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#2F81F7" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="c-glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2F81F7" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#2F81F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="c-vignette" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0A0C10" stop-opacity="0.75"/>
+      <stop offset="0.45" stop-color="#0A0C10" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0A0C10" stop-opacity="0.85"/>
+    </linearGradient>
+    <pattern id="c-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#161B22" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="640" fill="#0A0C10"/>
+  <circle cx="980" cy="240" r="420" fill="url(#c-glow)"/>
+
+  <g transform="translate(0 40)">
+    <polygon points="120,420 430,180 700,300 640,540 250,560" fill="url(#c-slab-a)" stroke="#1F2630"/>
+    <polygon points="620,300 900,120 1180,240 1120,470 760,540" fill="url(#c-slab-b)" opacity="0.85"/>
+    <polygon points="900,120 1180,240 1120,470" fill="none" stroke="#2F81F7" stroke-opacity="0.35"/>
+    <polyline points="430,180 700,300 900,120" fill="none" stroke="url(#c-edge)" stroke-width="2"/>
+    <polyline points="700,300 640,540 1120,470" fill="none" stroke="#2F81F7" stroke-opacity="0.25" stroke-width="1.5"/>
+  </g>
+
+  <g stroke="#2F81F7" stroke-opacity="0.22" stroke-width="1" fill="none">
+    <path d="M0 512H1280"/>
+    <path d="M0 96H1280"/>
+    <path d="M180 0V640"/>
+    <path d="M1040 0V640"/>
+  </g>
+
+  <rect width="1280" height="640" fill="url(#c-grid)" opacity="0.4"/>
+  <rect width="1280" height="640" fill="url(#c-vignette)"/>
+  <rect x="0.5" y="0.5" width="1279" height="639" fill="none" stroke="#1F2630"/>
+
+  <g fill="#8FC0FF">
+    <circle cx="430" cy="180" r="3">
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="300" r="2.5" opacity="0.7"/>
+    <circle cx="1180" cy="240" r="2.5" opacity="0.6"/>
+    <circle cx="640" cy="540" r="2" opacity="0.5"/>
+  </g>
+</svg>
